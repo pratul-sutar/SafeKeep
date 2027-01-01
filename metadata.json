@@ -1,0 +1,6 @@
+{
+  "name": "Keepsake",
+  "description": "Cross-platform iOS and Android wedding photo and video gallery powered directly by Google Drive, with on-device selfie matching and admin folder management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
